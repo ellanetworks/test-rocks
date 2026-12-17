@@ -1,6 +1,6 @@
 name: ueransim
 base: ubuntu@24.04
-version: '3.2.7'
+version: '3.4.0'
 summary: Open source 5G UE and RAN (gNodeB) implementation.
 description: |
     UERANSIM (pronounced "ju-i ræn sɪm"), is the open source state-of-the-art
@@ -19,7 +19,7 @@ environment:
 parts:
   ueransim:
     source: "https://github.com/aligungr/UERANSIM.git"
-    source-tag: "v3.2.7"
+    source-tag: "v3.4.0"
     plugin: nil
     build-packages:
       - cmake
